@@ -1,0 +1,27 @@
+# Build output
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.srec
+
+# STM32CubeIDE per-user stuff
+.metadata/
+.settings/
+*.launch
+RemoteSystemsTempFiles/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets
+secrets.h
